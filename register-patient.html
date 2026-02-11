@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Patient - MediClinic</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏥 MediClinic</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="patient-list.html">Patients</a></li>
+                <li><a href="register-patient.html" class="active">Register</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Register Patient Section -->
+    <section class="form-section">
+        <div class="form-container">
+            <h2>Register New Patient</h2>
+            
+            <form class="patient-form" id="registerPatientForm">
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    
+                    <div class="form-group">
+                        <label for="firstName">First Name:</label>
+                        <input 
+                            type="text" 
+                            id="firstName" 
+                            name="firstName" 
+                            placeholder="Enter first name" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name:</label>
+                        <input 
+                            type="text" 
+                            id="lastName" 
+                            name="lastName" 
+                            placeholder="Enter last name" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth:</label>
+                            <input 
+                                type="date" 
+                                id="dob" 
+                                name="dob" 
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="gender">Gender:</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Contact Information -->
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input 
+                            type="tel" 
+                            id="phone" 
+                            name="phone" 
+                            placeholder="Enter phone number" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="Enter email address" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address:</label>
+                        <input 
+                            type="text" 
+                            id="address" 
+                            name="address" 
+                            placeholder="Enter residential address" 
+                            required
+                        >
+                    </div>
+                </fieldset>
+
+                <!-- Medical Information -->
+                <fieldset>
+                    <legend>Medical Information</legend>
+                    
+                    <div class="form-group">
+                        <label for="bloodType">Blood Type:</label>
+                        <select id="bloodType" name="bloodType">
+                            <option value="">Select blood type</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="allergies">Known Allergies:</label>
+                        <textarea 
+                            id="allergies" 
+                            name="allergies" 
+                            placeholder="List any known allergies (optional)" 
+                            rows="3"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="medicalHistory">Medical History:</label>
+                        <textarea 
+                            id="medicalHistory" 
+                            name="medicalHistory" 
+                            placeholder="List any previous medical conditions (optional)" 
+                            rows="3"
+                        ></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- Form Actions -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Register Patient</button>
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    <a href="patient-list.html" class="btn btn-link">Back to Patient List</a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MediClinic. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

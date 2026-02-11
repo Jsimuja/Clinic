@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient List - MediClinic</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏥 MediClinic</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="patient-list.html" class="active">Patients</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Patient List Section -->
+    <section class="table-section">
+        <div class="container">
+            <div class="table-header">
+                <h2>Patient List</h2>
+                <a href="register-patient.html" class="btn btn-primary">+ Register New Patient</a>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="search-filter">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-box" 
+                    placeholder="Search by name or ID..."
+                >
+                <select id="filterGender" class="filter-select">
+                    <option value="">All Genders</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <!-- Patients Table -->
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Date of Birth</th>
+                        <th>Gender</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="patientTableBody">
+                    <tr>
+                        <td>001</td>
+                        <td>John Smith</td>
+                        <td>1985-03-15</td>
+                        <td>Male</td>
+                        <td>555-0101</td>
+                        <td>john.smith@email.com</td>
+                        <td class="actions">
+                            <button class="btn-small btn-view">View</button>
+                            <button class="btn-small btn-edit">Edit</button>
+                            <button class="btn-small btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Sarah Johnson</td>
+                        <td>1990-07-22</td>
+                        <td>Female</td>
+                        <td>555-0102</td>
+                        <td>sarah.johnson@email.com</td>
+                        <td class="actions">
+                            <button class="btn-small btn-view">View</button>
+                            <button class="btn-small btn-edit">Edit</button>
+                            <button class="btn-small btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td>Michael Brown</td>
+                        <td>1978-11-08</td>
+                        <td>Male</td>
+                        <td>555-0103</td>
+                        <td>michael.brown@email.com</td>
+                        <td class="actions">
+                            <button class="btn-small btn-view">View</button>
+                            <button class="btn-small btn-edit">Edit</button>
+                            <button class="btn-small btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>004</td>
+                        <td>Emma Davis</td>
+                        <td>1995-05-12</td>
+                        <td>Female</td>
+                        <td>555-0104</td>
+                        <td>emma.davis@email.com</td>
+                        <td class="actions">
+                            <button class="btn-small btn-view">View</button>
+                            <button class="btn-small btn-edit">Edit</button>
+                            <button class="btn-small btn-delete">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display:none;">
+                <p>No patients found matching your search criteria.</p>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn-page" disabled>&laquo; Previous</button>
+                <span class="page-info">Page 1 of 1</span>
+                <button class="btn-page" disabled>Next &raquo;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MediClinic. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

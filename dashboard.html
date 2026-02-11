@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - MediClinic</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏥 MediClinic</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="patient-list.html">Patients</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <h2>Dashboard</h2>
+
+            <!-- Statistics Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-content">
+                        <h3>Total Patients</h3>
+                        <p class="stat-number">156</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📋</div>
+                    <div class="stat-content">
+                        <h3>Today's Visits</h3>
+                        <p class="stat-number">12</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3>This Month</h3>
+                        <p class="stat-number">287</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">⚠️</div>
+                    <div class="stat-content">
+                        <h3>Pending Follow-ups</h3>
+                        <p class="stat-number">23</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h3>Quick Actions</h3>
+                <div class="action-buttons">
+                    <a href="register-patient.html" class="action-btn">
+                        <span class="action-icon">➕</span>
+                        <span>Register Patient</span>
+                    </a>
+                    <a href="visit-form.html" class="action-btn">
+                        <span class="action-icon">📝</span>
+                        <span>Record Visit</span>
+                    </a>
+                    <a href="patient-list.html" class="action-btn">
+                        <span class="action-icon">🔍</span>
+                        <span>View Patients</span>
+                    </a>
+                    <a href="#" class="action-btn">
+                        <span class="action-icon">📄</span>
+                        <span>Generate Report</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Recent Visits -->
+            <section class="recent-activity">
+                <h3>Recent Visits</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Patient Name</th>
+                            <th>Date</th>
+                            <th>Diagnosis</th>
+                            <th>Clinician</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Smith</td>
+                            <td>2026-01-21</td>
+                            <td>Common Cold</td>
+                            <td>Dr. James Wilson</td>
+                        </tr>
+                        <tr>
+                            <td>Sarah Johnson</td>
+                            <td>2026-01-21</td>
+                            <td>Hypertension Check</td>
+                            <td>Dr. Mary Bennett</td>
+                        </tr>
+                        <tr>
+                            <td>Michael Brown</td>
+                            <td>2026-01-20</td>
+                            <td>Diabetes Consultation</td>
+                            <td>Dr. James Wilson</td>
+                        </tr>
+                        <tr>
+                            <td>Emma Davis</td>
+                            <td>2026-01-20</td>
+                            <td>Regular Checkup</td>
+                            <td>Dr. Mary Bennett</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Clinic Statistics Chart Area (Placeholder) -->
+            <section class="chart-section">
+                <h3>Monthly Statistics</h3>
+                <div class="chart-placeholder">
+                    <p>Chart area - Ready for JavaScript charting library integration</p>
+                    <p style="font-size: 12px; color: #999;">Visits by month data visualization coming in Phase 3</p>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MediClinic. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
